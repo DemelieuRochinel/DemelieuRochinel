@@ -1,6 +1,6 @@
 # Hi, I'm Lekeugo 👋
 
-Sinior Computer Engineering (Software Engineering) at the University of Buea, Cameroon.
+Senior Computer Engineering (Software Engineering) at the University of Buea, Cameroon.
 I build full-stack .NET applications with clean architecture (SOLID, event-driven design).
 
 ## What I'm working on
