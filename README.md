@@ -9,6 +9,7 @@ I build full-stack .NET applications with clean architecture (SOLID, event-drive
 
 ## Tech stack
 C# · .NET · ASP.NET Core · Blazor · .NET MAUI · WPF · SQL · Git
+C++ ·
 
 ## Currently
 Studying large codebases to start contributing to open source.
